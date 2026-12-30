@@ -11,6 +11,14 @@ Plataforma de comercio electrónico para una joyería de lujo (oro, relojes y pe
 
 ---
 
+## 📸 Capturas
+
+| Catálogo principal | Inicio de sesión |
+|:---:|:---:|
+| ![Catálogo principal](docs/screenshots/catalogo.png) | ![Inicio de sesión](docs/screenshots/login.png) |
+
+---
+
 ## ✨ Características principales
 
 ### Tienda (cliente)
