@@ -1,0 +1,48 @@
+# ── Dependencias ─────────────────────────────────────────────
+backend/vendor/
+frontend/node_modules/
+
+# ── Builds ───────────────────────────────────────────────────
+frontend/dist/
+
+# ── Variables de entorno (NUNCA subir secretos) ──────────────
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+!.env.example
+
+# ── Uploads y archivos generados en tiempo de ejecución ──────
+backend/storage/
+backend/public/storage/
+backend/public/api/storage/
+
+# ── Logs y temporales ────────────────────────────────────────
+*.log
+error_log
+backend/tmp/
+backend/cache/
+*.tmp
+
+# ── Archivos de depuración / pruebas locales ─────────────────
+/nul
+/test-setup.html
+backend/debug_check_orders.php
+backend/test_*.php
+backend/public/test_debug.php
+backend/public/test-api.html
+backend/public/api/debug.php
+backend/public/api/debug2.php
+backend/public/api/test.php
+
+# ── Lockfile alterno (el proyecto usa npm) ───────────────────
+frontend/pnpm-lock.yaml
+
+# ── Sistema operativo / IDE ──────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
