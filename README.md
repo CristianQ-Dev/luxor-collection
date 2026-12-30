@@ -1,5 +1,11 @@
 # Luxor Collection — E-commerce Full-Stack para Joyería
 
+![Catálogo principal](docs/screenshots/catalogo.png)
+
+<p align="center">
+  <img src="docs/screenshots/login.png" width="460" alt="Inicio de sesión" />
+</p>
+
 [![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-3-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
@@ -8,14 +14,6 @@
 [![Redis](https://img.shields.io/badge/Redis-opcional-DC382D?logo=redis&logoColor=white)](https://redis.io/)
 
 Plataforma de comercio electrónico para una joyería de lujo (oro, relojes y perfumes), con tienda para clientes, panel administrativo, flujo KYC, logística con pago contra entrega (COD) y actualización dinámica de precios según la cotización del oro.
-
----
-
-## 📸 Capturas
-
-| Catálogo principal | Inicio de sesión |
-|:---:|:---:|
-| ![Catálogo principal](docs/screenshots/catalogo.png) | ![Inicio de sesión](docs/screenshots/login.png) |
 
 ---
 
