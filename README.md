@@ -201,4 +201,4 @@ php tests/kyc_flujo_test.php
 
 ## Autor
 
-**Cristian** — [GitHub](https://github.com/TU_USUARIO)
+**Cristian** — [GitHub](https://github.com/CristianQ-Dev)
